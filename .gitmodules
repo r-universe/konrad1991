@@ -2,10 +2,6 @@
 	path = .registry
 	url = https://github.com/konrad1991/konrad1991.r-universe.dev
 	branch = HEAD
-[submodule "OpenDOE"]
-	path = OpenDOE
-	url = https://github.com/ComPlat/OpenStats
-	subdir = OpenDOE
 [submodule "OpenStats"]
 	path = OpenStats
 	url = https://github.com/ComPlat/OpenStats
@@ -13,10 +9,6 @@
 [submodule "Random"]
 	path = Random
 	url = https://github.com/Konrad1991/Random
-[submodule "Randomization"]
-	path = Randomization
-	url = https://github.com/ComPlat/OpenStats
-	subdir = Randomization
 [submodule "ast2ast"]
 	path = ast2ast
 	url = https://github.com/Konrad1991/ast2ast
